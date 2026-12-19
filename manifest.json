@@ -55,7 +55,7 @@
       "verified": {
         "sudo": "pass",
         "gnome_lock_screen": "pass",
-        "polkit_popup": "not_tested",
+        "polkit_popup": "pass",
         "gdm_login_after_cold_boot": "not_tested",
         "recovery_after_forced_shutdown": "not_tested"
       }

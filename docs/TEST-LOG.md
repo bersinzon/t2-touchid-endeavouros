@@ -12,5 +12,6 @@
 | 18:40 | `sudo -k; sudo true` in a new terminal | Finger down 18:40:03 → recognised finger 0 at 18:40:04 → command ran, no password. |
 | after 18:40 | Super+L lock screen | Unlocked with fingerprint. |
 | — | `bash scripts/check.sh` | `OVERALL: OK` |
+| 19:05 | `pkexec true` (GNOME polkit admin dialog) | Dialog asked for finger 19:05:59 → recognised finger 0 at 19:06:01 → command ran as root, no password. |
 
-Not tested yet: polkit pop-up with finger, GDM first login after cold boot, behaviour after a forced shutdown (T05).
+Not tested yet: GDM first login after cold boot, behaviour after a forced shutdown (T05).

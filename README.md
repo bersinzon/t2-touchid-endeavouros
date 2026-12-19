@@ -16,7 +16,7 @@ Linux never enrolls or changes anything on the T2, so macOS Touch ID keeps worki
 | Where | Works | Notes |
 |---|---|---|
 | `sudo` in a terminal | ✅ | Finger first; Esc or 10 s timeout falls back to password |
-| Admin pop-ups (polkit: software install, system settings) | ✅ | Same rule as `sudo` |
+| Admin pop-ups (polkit: software install, system settings) | ✅ | Same rule as `sudo`; tested with `pkexec true` |
 | GNOME lock screen (Super+L) | ✅ | Uses GNOME's own `gdm-fingerprint` service |
 | GNOME login after a reboot | ⚠️ | Finger may work, but type the password: the keyring (saved passwords, Wi-Fi keys) only unlocks with the password |
 | Enrolling / changing fingers on Linux | ❌ | By design. Enroll in macOS |
