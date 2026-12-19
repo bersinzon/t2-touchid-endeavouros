@@ -32,7 +32,8 @@ Linux never enrolls or changes anything on the T2, so macOS Touch ID keeps worki
 ## Setup (3 steps, ~5 minutes)
 
 ```bash
-git clone <this repo> ~/t2-touchid-endeavouros && cd ~/t2-touchid-endeavouros
+git clone https://github.com/bersinzon/t2-touchid-endeavouros.git ~/t2-touchid-endeavouros
+cd ~/t2-touchid-endeavouros
 
 # 1. install + configure + enable the bridge (backs up PAM files to ./backup-<date>/)
 sudo bash scripts/1-install.sh

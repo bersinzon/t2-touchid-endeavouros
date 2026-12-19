@@ -1,6 +1,8 @@
 {
   "schema": "t2-touchid-endeavouros/manifest@1",
   "name": "t2-touchid-endeavouros",
+  "repository": "https://github.com/bersinzon/t2-touchid-endeavouros",
+  "clone": "git clone https://github.com/bersinzon/t2-touchid-endeavouros.git ~/t2-touchid-endeavouros && cd ~/t2-touchid-endeavouros",
   "summary": "Use the Apple T2 Touch ID sensor (fingers enrolled in macOS) for sudo, polkit and the GNOME lock screen on EndeavourOS/Arch, via KaiT2en's t2-touchid bridge from the arch-mact2 repo and stock fprintd.",
   "status": "working",
   "last_verified": "2026-12-19",
